@@ -1,0 +1,844 @@
+{
+ "rewrites": [
+  {
+   "source": "/css/style.css",
+   "destination": "/1/css/style.css"
+  },
+  {
+   "source": "/img/amongus.webp",
+   "destination": "/1/img/amongus.webp"
+  },
+  {
+   "source": "/img/app-echora-android.webp",
+   "destination": "/1/img/app-echora-android.webp"
+  },
+  {
+   "source": "/img/app-echora-studio.webp",
+   "destination": "/1/img/app-echora-studio.webp"
+  },
+  {
+   "source": "/img/app-primedesk.webp",
+   "destination": "/1/img/app-primedesk.webp"
+  },
+  {
+   "source": "/img/app-primeforge.webp",
+   "destination": "/1/img/app-primeforge.webp"
+  },
+  {
+   "source": "/img/app-primefs.webp",
+   "destination": "/1/img/app-primefs.webp"
+  },
+  {
+   "source": "/img/audi.webp",
+   "destination": "/1/img/audi.webp"
+  },
+  {
+   "source": "/img/baymax-1.webp",
+   "destination": "/1/img/baymax-1.webp"
+  },
+  {
+   "source": "/img/baymax-2.webp",
+   "destination": "/1/img/baymax-2.webp"
+  },
+  {
+   "source": "/img/baymax-3.webp",
+   "destination": "/1/img/baymax-3.webp"
+  },
+  {
+   "source": "/img/billboard-1.webp",
+   "destination": "/1/img/billboard-1.webp"
+  },
+  {
+   "source": "/img/billboard-2.webp",
+   "destination": "/1/img/billboard-2.webp"
+  },
+  {
+   "source": "/img/billboard-3.webp",
+   "destination": "/1/img/billboard-3.webp"
+  },
+  {
+   "source": "/img/bunny.webp",
+   "destination": "/1/img/bunny.webp"
+  },
+  {
+   "source": "/img/capsules.webp",
+   "destination": "/1/img/capsules.webp"
+  },
+  {
+   "source": "/img/cards.webp",
+   "destination": "/1/img/cards.webp"
+  },
+  {
+   "source": "/img/castle.webp",
+   "destination": "/1/img/castle.webp"
+  },
+  {
+   "source": "/img/club-1.webp",
+   "destination": "/1/img/club-1.webp"
+  },
+  {
+   "source": "/img/club-2.webp",
+   "destination": "/1/img/club-2.webp"
+  },
+  {
+   "source": "/img/cover-3d.webp",
+   "destination": "/1/img/cover-3d.webp"
+  },
+  {
+   "source": "/img/cover-brand.webp",
+   "destination": "/1/img/cover-brand.webp"
+  },
+  {
+   "source": "/img/cover-graphic.webp",
+   "destination": "/1/img/cover-graphic.webp"
+  },
+  {
+   "source": "/img/cover-motion.webp",
+   "destination": "/1/img/cover-motion.webp"
+  },
+  {
+   "source": "/img/cover-software.webp",
+   "destination": "/1/img/cover-software.webp"
+  },
+  {
+   "source": "/img/cover-uiux.webp",
+   "destination": "/1/img/cover-uiux.webp"
+  },
+  {
+   "source": "/img/deck-1.webp",
+   "destination": "/1/img/deck-1.webp"
+  },
+  {
+   "source": "/img/deck-2.webp",
+   "destination": "/1/img/deck-2.webp"
+  },
+  {
+   "source": "/img/deck-3.webp",
+   "destination": "/1/img/deck-3.webp"
+  },
+  {
+   "source": "/img/deck-4.webp",
+   "destination": "/1/img/deck-4.webp"
+  },
+  {
+   "source": "/img/double-1.webp",
+   "destination": "/1/img/double-1.webp"
+  },
+  {
+   "source": "/img/double-2.webp",
+   "destination": "/1/img/double-2.webp"
+  },
+  {
+   "source": "/img/glass-1.webp",
+   "destination": "/1/img/glass-1.webp"
+  },
+  {
+   "source": "/img/glass-2.webp",
+   "destination": "/1/img/glass-2.webp"
+  },
+  {
+   "source": "/img/glass-3.webp",
+   "destination": "/1/img/glass-3.webp"
+  },
+  {
+   "source": "/img/hansika.webp",
+   "destination": "/1/img/hansika.webp"
+  },
+  {
+   "source": "/img/harish-k.jpg",
+   "destination": "/1/img/harish-k.jpg"
+  },
+  {
+   "source": "/img/harley.webp",
+   "destination": "/1/img/harley.webp"
+  },
+  {
+   "source": "/img/hbot-2.webp",
+   "destination": "/1/img/hbot-2.webp"
+  },
+  {
+   "source": "/img/hbot-3.webp",
+   "destination": "/1/img/hbot-3.webp"
+  },
+  {
+   "source": "/img/hbot-4.webp",
+   "destination": "/4/img/hbot-4.webp"
+  },
+  {
+   "source": "/img/hbot-5.webp",
+   "destination": "/4/img/hbot-5.webp"
+  },
+  {
+   "source": "/img/hbot-7.webp",
+   "destination": "/4/img/hbot-7.webp"
+  },
+  {
+   "source": "/img/hood-1.webp",
+   "destination": "/4/img/hood-1.webp"
+  },
+  {
+   "source": "/img/hood-3.webp",
+   "destination": "/4/img/hood-3.webp"
+  },
+  {
+   "source": "/img/hood-4.webp",
+   "destination": "/4/img/hood-4.webp"
+  },
+  {
+   "source": "/img/icon.svg",
+   "destination": "/4/img/icon.svg"
+  },
+  {
+   "source": "/img/kozhi-26.webp",
+   "destination": "/4/img/kozhi-26.webp"
+  },
+  {
+   "source": "/img/kozhi-27.webp",
+   "destination": "/4/img/kozhi-27.webp"
+  },
+  {
+   "source": "/img/kozhi-28.webp",
+   "destination": "/4/img/kozhi-28.webp"
+  },
+  {
+   "source": "/img/kozhi-29.webp",
+   "destination": "/4/img/kozhi-29.webp"
+  },
+  {
+   "source": "/img/kozhi-30.webp",
+   "destination": "/4/img/kozhi-30.webp"
+  },
+  {
+   "source": "/img/kozhi-31.webp",
+   "destination": "/4/img/kozhi-31.webp"
+  },
+  {
+   "source": "/img/kozhi-32.webp",
+   "destination": "/4/img/kozhi-32.webp"
+  },
+  {
+   "source": "/img/kozhi-33.webp",
+   "destination": "/4/img/kozhi-33.webp"
+  },
+  {
+   "source": "/img/kozhi-34.webp",
+   "destination": "/4/img/kozhi-34.webp"
+  },
+  {
+   "source": "/img/kozhi-35.webp",
+   "destination": "/4/img/kozhi-35.webp"
+  },
+  {
+   "source": "/img/kozhi-36.webp",
+   "destination": "/4/img/kozhi-36.webp"
+  },
+  {
+   "source": "/img/kozhi-37.webp",
+   "destination": "/4/img/kozhi-37.webp"
+  },
+  {
+   "source": "/img/kozhi-48.webp",
+   "destination": "/4/img/kozhi-48.webp"
+  },
+  {
+   "source": "/img/kozhi-49.webp",
+   "destination": "/4/img/kozhi-49.webp"
+  },
+  {
+   "source": "/img/kozhi-50.webp",
+   "destination": "/4/img/kozhi-50.webp"
+  },
+  {
+   "source": "/img/kozhi-51.webp",
+   "destination": "/4/img/kozhi-51.webp"
+  },
+  {
+   "source": "/img/kozhi-52.webp",
+   "destination": "/4/img/kozhi-52.webp"
+  },
+  {
+   "source": "/img/kozhi-53.webp",
+   "destination": "/4/img/kozhi-53.webp"
+  },
+  {
+   "source": "/img/kozhi-54.webp",
+   "destination": "/4/img/kozhi-54.webp"
+  },
+  {
+   "source": "/img/kozhi-55.webp",
+   "destination": "/4/img/kozhi-55.webp"
+  },
+  {
+   "source": "/img/kozhi-56.webp",
+   "destination": "/4/img/kozhi-56.webp"
+  },
+  {
+   "source": "/img/kozhi-57.webp",
+   "destination": "/4/img/kozhi-57.webp"
+  },
+  {
+   "source": "/img/kozhi-58.webp",
+   "destination": "/4/img/kozhi-58.webp"
+  },
+  {
+   "source": "/img/kozhi-59.webp",
+   "destination": "/4/img/kozhi-59.webp"
+  },
+  {
+   "source": "/img/kozhi-60.webp",
+   "destination": "/4/img/kozhi-60.webp"
+  },
+  {
+   "source": "/img/kozhi-61.webp",
+   "destination": "/4/img/kozhi-61.webp"
+  },
+  {
+   "source": "/img/kozhi-62.webp",
+   "destination": "/4/img/kozhi-62.webp"
+  },
+  {
+   "source": "/img/kozhi-63.webp",
+   "destination": "/4/img/kozhi-63.webp"
+  },
+  {
+   "source": "/img/kozhi-64.webp",
+   "destination": "/4/img/kozhi-64.webp"
+  },
+  {
+   "source": "/img/kozhi-65.webp",
+   "destination": "/4/img/kozhi-65.webp"
+  },
+  {
+   "source": "/img/kozhi-66.webp",
+   "destination": "/4/img/kozhi-66.webp"
+  },
+  {
+   "source": "/img/kozhi-67.webp",
+   "destination": "/4/img/kozhi-67.webp"
+  },
+  {
+   "source": "/img/kozhi-68.webp",
+   "destination": "/4/img/kozhi-68.webp"
+  },
+  {
+   "source": "/img/kozhi-69.webp",
+   "destination": "/4/img/kozhi-69.webp"
+  },
+  {
+   "source": "/img/kozhi-70.webp",
+   "destination": "/2/img/kozhi-70.webp"
+  },
+  {
+   "source": "/img/kozhi-71.webp",
+   "destination": "/2/img/kozhi-71.webp"
+  },
+  {
+   "source": "/img/kozhi-72.webp",
+   "destination": "/2/img/kozhi-72.webp"
+  },
+  {
+   "source": "/img/lamp.webp",
+   "destination": "/2/img/lamp.webp"
+  },
+  {
+   "source": "/img/lingam-1.webp",
+   "destination": "/2/img/lingam-1.webp"
+  },
+  {
+   "source": "/img/lingam-2.webp",
+   "destination": "/2/img/lingam-2.webp"
+  },
+  {
+   "source": "/img/lingam-3.webp",
+   "destination": "/2/img/lingam-3.webp"
+  },
+  {
+   "source": "/img/microbot-1.webp",
+   "destination": "/2/img/microbot-1.webp"
+  },
+  {
+   "source": "/img/msi-in.webp",
+   "destination": "/2/img/msi-in.webp"
+  },
+  {
+   "source": "/img/msi-out.webp",
+   "destination": "/2/img/msi-out.webp"
+  },
+  {
+   "source": "/img/mug.webp",
+   "destination": "/2/img/mug.webp"
+  },
+  {
+   "source": "/img/mushroom.webp",
+   "destination": "/2/img/mushroom.webp"
+  },
+  {
+   "source": "/img/neck-1.webp",
+   "destination": "/2/img/neck-1.webp"
+  },
+  {
+   "source": "/img/neck-2.webp",
+   "destination": "/2/img/neck-2.webp"
+  },
+  {
+   "source": "/img/nimbus-1.webp",
+   "destination": "/2/img/nimbus-1.webp"
+  },
+  {
+   "source": "/img/orange.webp",
+   "destination": "/2/img/orange.webp"
+  },
+  {
+   "source": "/img/orb.webp",
+   "destination": "/2/img/orb.webp"
+  },
+  {
+   "source": "/img/packet.webp",
+   "destination": "/2/img/packet.webp"
+  },
+  {
+   "source": "/img/penny.webp",
+   "destination": "/2/img/penny.webp"
+  },
+  {
+   "source": "/img/pizza-1.webp",
+   "destination": "/2/img/pizza-1.webp"
+  },
+  {
+   "source": "/img/pizza-4.webp",
+   "destination": "/2/img/pizza-4.webp"
+  },
+  {
+   "source": "/img/pmg.webp",
+   "destination": "/2/img/pmg.webp"
+  },
+  {
+   "source": "/img/pokeball.webp",
+   "destination": "/2/img/pokeball.webp"
+  },
+  {
+   "source": "/img/portrait-billboard.webp",
+   "destination": "/2/img/portrait-billboard.webp"
+  },
+  {
+   "source": "/img/portrait.webp",
+   "destination": "/2/img/portrait.webp"
+  },
+  {
+   "source": "/img/ptg.webp",
+   "destination": "/2/img/ptg.webp"
+  },
+  {
+   "source": "/img/rp-1.webp",
+   "destination": "/2/img/rp-1.webp"
+  },
+  {
+   "source": "/img/rp-2.webp",
+   "destination": "/2/img/rp-2.webp"
+  },
+  {
+   "source": "/img/skincare.webp",
+   "destination": "/2/img/skincare.webp"
+  },
+  {
+   "source": "/img/smudge.webp",
+   "destination": "/2/img/smudge.webp"
+  },
+  {
+   "source": "/img/spidey-2.webp",
+   "destination": "/2/img/spidey-2.webp"
+  },
+  {
+   "source": "/img/sunset.webp",
+   "destination": "/2/img/sunset.webp"
+  },
+  {
+   "source": "/img/supergirl-line.webp",
+   "destination": "/2/img/supergirl-line.webp"
+  },
+  {
+   "source": "/img/supergirl.webp",
+   "destination": "/2/img/supergirl.webp"
+  },
+  {
+   "source": "/img/superman.webp",
+   "destination": "/2/img/superman.webp"
+  },
+  {
+   "source": "/img/tex-1.webp",
+   "destination": "/4/img/tex-1.webp"
+  },
+  {
+   "source": "/img/tex-2.webp",
+   "destination": "/4/img/tex-2.webp"
+  },
+  {
+   "source": "/img/ux-echora-android.webp",
+   "destination": "/4/img/ux-echora-android.webp"
+  },
+  {
+   "source": "/img/ux-echora-studio.webp",
+   "destination": "/4/img/ux-echora-studio.webp"
+  },
+  {
+   "source": "/img/ux-primedesk.webp",
+   "destination": "/4/img/ux-primedesk.webp"
+  },
+  {
+   "source": "/img/ux-primeforge.webp",
+   "destination": "/4/img/ux-primeforge.webp"
+  },
+  {
+   "source": "/img/ux-primefs.webp",
+   "destination": "/4/img/ux-primefs.webp"
+  },
+  {
+   "source": "/img/v-actions.webp",
+   "destination": "/4/img/v-actions.webp"
+  },
+  {
+   "source": "/img/v-apps.webp",
+   "destination": "/4/img/v-apps.webp"
+  },
+  {
+   "source": "/img/v-banner.webp",
+   "destination": "/4/img/v-banner.webp"
+  },
+  {
+   "source": "/img/v-bird.webp",
+   "destination": "/4/img/v-bird.webp"
+  },
+  {
+   "source": "/img/v-car.webp",
+   "destination": "/4/img/v-car.webp"
+  },
+  {
+   "source": "/img/v-city.webp",
+   "destination": "/4/img/v-city.webp"
+  },
+  {
+   "source": "/img/v-echo.webp",
+   "destination": "/4/img/v-echo.webp"
+  },
+  {
+   "source": "/img/v-ember.webp",
+   "destination": "/4/img/v-ember.webp"
+  },
+  {
+   "source": "/img/v-flight.webp",
+   "destination": "/4/img/v-flight.webp"
+  },
+  {
+   "source": "/img/v-gravity.webp",
+   "destination": "/4/img/v-gravity.webp"
+  },
+  {
+   "source": "/img/v-harish-dots.webp",
+   "destination": "/4/img/v-harish-dots.webp"
+  },
+  {
+   "source": "/img/v-harish-lines.webp",
+   "destination": "/4/img/v-harish-lines.webp"
+  },
+  {
+   "source": "/img/v-harish-reels.webp",
+   "destination": "/5/img/v-harish-reels.webp"
+  },
+  {
+   "source": "/img/v-infographic.webp",
+   "destination": "/5/img/v-infographic.webp"
+  },
+  {
+   "source": "/img/v-lightsout.webp",
+   "destination": "/5/img/v-lightsout.webp"
+  },
+  {
+   "source": "/img/v-loaders.webp",
+   "destination": "/5/img/v-loaders.webp"
+  },
+  {
+   "source": "/img/v-logo.webp",
+   "destination": "/5/img/v-logo.webp"
+  },
+  {
+   "source": "/img/v-microbot.webp",
+   "destination": "/5/img/v-microbot.webp"
+  },
+  {
+   "source": "/img/v-mouse.webp",
+   "destination": "/5/img/v-mouse.webp"
+  },
+  {
+   "source": "/img/v-orbit.webp",
+   "destination": "/5/img/v-orbit.webp"
+  },
+  {
+   "source": "/img/v-reel-1.webp",
+   "destination": "/5/img/v-reel-1.webp"
+  },
+  {
+   "source": "/img/v-reel-2.webp",
+   "destination": "/5/img/v-reel-2.webp"
+  },
+  {
+   "source": "/img/v-reel-3.webp",
+   "destination": "/5/img/v-reel-3.webp"
+  },
+  {
+   "source": "/img/v-reel-4.webp",
+   "destination": "/5/img/v-reel-4.webp"
+  },
+  {
+   "source": "/img/v-reel-5.webp",
+   "destination": "/5/img/v-reel-5.webp"
+  },
+  {
+   "source": "/img/v-shorts-1.webp",
+   "destination": "/5/img/v-shorts-1.webp"
+  },
+  {
+   "source": "/img/v-shorts-2.webp",
+   "destination": "/5/img/v-shorts-2.webp"
+  },
+  {
+   "source": "/img/v-skylark.webp",
+   "destination": "/5/img/v-skylark.webp"
+  },
+  {
+   "source": "/img/v-slice.webp",
+   "destination": "/5/img/v-slice.webp"
+  },
+  {
+   "source": "/img/v-stretch.webp",
+   "destination": "/5/img/v-stretch.webp"
+  },
+  {
+   "source": "/img/v-trek.webp",
+   "destination": "/5/img/v-trek.webp"
+  },
+  {
+   "source": "/img/v-walk.webp",
+   "destination": "/5/img/v-walk.webp"
+  },
+  {
+   "source": "/img/v-war.webp",
+   "destination": "/5/img/v-war.webp"
+  },
+  {
+   "source": "/img/volcano.webp",
+   "destination": "/5/img/volcano.webp"
+  },
+  {
+   "source": "/img/wonder.webp",
+   "destination": "/5/img/wonder.webp"
+  },
+  {
+   "source": "/img/ysk-motors.webp",
+   "destination": "/5/img/ysk-motors.webp"
+  },
+  {
+   "source": "/img/ysk.webp",
+   "destination": "/5/img/ysk.webp"
+  },
+  {
+   "source": "/js/main.js",
+   "destination": "/4/js/main.js"
+  },
+  {
+   "source": "/video/actions-small.mp4",
+   "destination": "/3/video/actions-small.mp4"
+  },
+  {
+   "source": "/video/actions.mp4",
+   "destination": "/3/video/actions.mp4"
+  },
+  {
+   "source": "/video/apps.mp4",
+   "destination": "/3/video/apps.mp4"
+  },
+  {
+   "source": "/video/banner.mp4",
+   "destination": "/3/video/banner.mp4"
+  },
+  {
+   "source": "/video/bird-small.mp4",
+   "destination": "/3/video/bird-small.mp4"
+  },
+  {
+   "source": "/video/bird.mp4",
+   "destination": "/3/video/bird.mp4"
+  },
+  {
+   "source": "/video/car-small.mp4",
+   "destination": "/3/video/car-small.mp4"
+  },
+  {
+   "source": "/video/car.mp4",
+   "destination": "/3/video/car.mp4"
+  },
+  {
+   "source": "/video/city-small.mp4",
+   "destination": "/3/video/city-small.mp4"
+  },
+  {
+   "source": "/video/city.mp4",
+   "destination": "/3/video/city.mp4"
+  },
+  {
+   "source": "/video/echo-small.mp4",
+   "destination": "/3/video/echo-small.mp4"
+  },
+  {
+   "source": "/video/echo.mp4",
+   "destination": "/3/video/echo.mp4"
+  },
+  {
+   "source": "/video/ember-small.mp4",
+   "destination": "/3/video/ember-small.mp4"
+  },
+  {
+   "source": "/video/ember.mp4",
+   "destination": "/3/video/ember.mp4"
+  },
+  {
+   "source": "/video/flight.mp4",
+   "destination": "/3/video/flight.mp4"
+  },
+  {
+   "source": "/video/gravity-small.mp4",
+   "destination": "/3/video/gravity-small.mp4"
+  },
+  {
+   "source": "/video/gravity.mp4",
+   "destination": "/3/video/gravity.mp4"
+  },
+  {
+   "source": "/video/harish-dots-small.mp4",
+   "destination": "/3/video/harish-dots-small.mp4"
+  },
+  {
+   "source": "/video/harish-dots.mp4",
+   "destination": "/3/video/harish-dots.mp4"
+  },
+  {
+   "source": "/video/harish-lines-small.mp4",
+   "destination": "/3/video/harish-lines-small.mp4"
+  },
+  {
+   "source": "/video/harish-lines.mp4",
+   "destination": "/3/video/harish-lines.mp4"
+  },
+  {
+   "source": "/video/harish-reels-small.mp4",
+   "destination": "/3/video/harish-reels-small.mp4"
+  },
+  {
+   "source": "/video/harish-reels.mp4",
+   "destination": "/3/video/harish-reels.mp4"
+  },
+  {
+   "source": "/video/infographic.mp4",
+   "destination": "/3/video/infographic.mp4"
+  },
+  {
+   "source": "/video/lightsout.mp4",
+   "destination": "/3/video/lightsout.mp4"
+  },
+  {
+   "source": "/video/loaders.mp4",
+   "destination": "/5/video/loaders.mp4"
+  },
+  {
+   "source": "/video/logo-small.mp4",
+   "destination": "/5/video/logo-small.mp4"
+  },
+  {
+   "source": "/video/logo.mp4",
+   "destination": "/5/video/logo.mp4"
+  },
+  {
+   "source": "/video/microbot.mp4",
+   "destination": "/5/video/microbot.mp4"
+  },
+  {
+   "source": "/video/mouse.mp4",
+   "destination": "/5/video/mouse.mp4"
+  },
+  {
+   "source": "/video/orbit-small.mp4",
+   "destination": "/5/video/orbit-small.mp4"
+  },
+  {
+   "source": "/video/orbit.mp4",
+   "destination": "/5/video/orbit.mp4"
+  },
+  {
+   "source": "/video/reel-1.mp4",
+   "destination": "/5/video/reel-1.mp4"
+  },
+  {
+   "source": "/video/reel-2.mp4",
+   "destination": "/5/video/reel-2.mp4"
+  },
+  {
+   "source": "/video/reel-3.mp4",
+   "destination": "/5/video/reel-3.mp4"
+  },
+  {
+   "source": "/video/reel-4.mp4",
+   "destination": "/5/video/reel-4.mp4"
+  },
+  {
+   "source": "/video/reel-5.mp4",
+   "destination": "/5/video/reel-5.mp4"
+  },
+  {
+   "source": "/video/shorts-1.mp4",
+   "destination": "/5/video/shorts-1.mp4"
+  },
+  {
+   "source": "/video/shorts-2.mp4",
+   "destination": "/5/video/shorts-2.mp4"
+  },
+  {
+   "source": "/video/skylark-small.mp4",
+   "destination": "/5/video/skylark-small.mp4"
+  },
+  {
+   "source": "/video/skylark.mp4",
+   "destination": "/5/video/skylark.mp4"
+  },
+  {
+   "source": "/video/slice-small.mp4",
+   "destination": "/5/video/slice-small.mp4"
+  },
+  {
+   "source": "/video/slice.mp4",
+   "destination": "/5/video/slice.mp4"
+  },
+  {
+   "source": "/video/stretch-small.mp4",
+   "destination": "/5/video/stretch-small.mp4"
+  },
+  {
+   "source": "/video/stretch.mp4",
+   "destination": "/5/video/stretch.mp4"
+  },
+  {
+   "source": "/video/trek.mp4",
+   "destination": "/5/video/trek.mp4"
+  },
+  {
+   "source": "/video/walk-small.mp4",
+   "destination": "/5/video/walk-small.mp4"
+  },
+  {
+   "source": "/video/walk.mp4",
+   "destination": "/5/video/walk.mp4"
+  },
+  {
+   "source": "/video/war.mp4",
+   "destination": "/5/video/war.mp4"
+  }
+ ]
+}
